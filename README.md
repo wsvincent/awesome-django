@@ -294,6 +294,7 @@ _For a complete listing of all available packages, see [Django Packages](https:/
 - [django-feature-policy](https://github.com/adamchainz/django-permissions-policy) - Set the draft security HTTP header `Feature-Policy` on a Django app.
 - [django-protected-media](https://github.com/cobusc/django-protected-media) - Manages media that are considered sensitive in a protected fashion.
 - [DJ Checkup](https://djcheckup.com) - Runs several checks on your deployed Django site to check for common security mistakes.
+- [osv-supply-chain-vulnerabilities-mcp](https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp) - Zero-key MCP server for auditing Python and Django packages against the OSV vulnerability database.
 
 ### Static Assets
 - [django-storages](https://github.com/jschneier/django-storages) - A single library to support multiple custom storage backends for Django.
