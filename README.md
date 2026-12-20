@@ -188,6 +188,7 @@ _For a complete listing of all available packages, see [Django Packages](https:/
 ### ECommerce
 - [saleor](https://github.com/saleor/saleor) - GraphQL-based Django E-Commerce Platform.
 - [django-oscar](https://github.com/django-oscar/django-oscar) - Domain-driven e-commerce for Django.
+- [django-lfs](https://github.com/diefenbach/django-lfs) - Online shop with a management interface and configurable price, tax, shipping and payment rules.
 
 ### Editors
 <!--lint ignore awesome-list-item-->
