@@ -560,6 +560,7 @@ _Open source tools that deploy your app to servers you own._
 - [pretix](https://github.com/pretix/pretix) - Ticket shop application for conferences, festivals, concerts, and other events.
 - [pretalx](https://github.com/pretalx/pretalx) - Conference planning tool for the call for papers, scheduling, and speaker management.
 - [ioe](https://github.com/zhtyyx/ioe) - Self-hosted retail store management with inventory, sales checkout, and member accounts.
+- [BottleCRM](https://github.com/django-crm/Django-CRM) - Self-hosted, multi-tenant CRM with sales, helpdesk, and invoicing, built with Django REST Framework and SvelteKit.
 
 ## Django REST Framework
 
