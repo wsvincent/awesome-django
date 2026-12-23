@@ -597,4 +597,4 @@ _Wagtail, the powerful CMS for modern websites._
 - [Wagtail events](https://wagtail.org/events/) - Online and in-person Wagtail events.
 <!--lint enable double-link-->
 
-A convenient way to browse and search repositories from this list is available at [awesome.lvtd.dev/lists/awesome-django](https://awesome.lvtd.dev/lists/awesome-django/).
+[Browse Awesome](https://browseawesome.com/lists/awesome-django/) lets you search this list’s GitHub repositories, filter by language, and sort by stars or recent commits.
