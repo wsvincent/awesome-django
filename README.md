@@ -372,6 +372,7 @@ Standalone tools that help in developing Django projects.
 
 ### Static Analysis
 - [django-orm-lens](https://github.com/FROWNINGdev/django-orm-lens) - Model-level static analysis: ER diagrams, N+1 detection, schema drift, and blast radius in CI, without a database or Django boot.
+- [django-stubs](https://github.com/typeddjango/django-stubs) - Type stubs and a mypy plugin for more precise static typing of Django code.
 
 ## Python Packages
 
