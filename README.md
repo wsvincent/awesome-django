@@ -560,6 +560,7 @@ _Open source tools that deploy your app to servers you own._
 - [pretix](https://github.com/pretix/pretix) - Ticket shop application for conferences, festivals, concerts, and other events.
 - [pretalx](https://github.com/pretalx/pretalx) - Conference planning tool for the call for papers, scheduling, and speaker management.
 - [ioe](https://github.com/zhtyyx/ioe) - Self-hosted retail store management with inventory, sales checkout, and member accounts.
+- [Spug](https://github.com/openspug/spug) - A self-hosted Django dashboard for running SSH commands across groups of servers and retrying failed hosts.
 
 ## Django REST Framework
 
