@@ -202,6 +202,7 @@ _For a complete listing of all available packages, see [Django Packages](https:/
 
 ### Files/Images
 - [django-cleanup](https://github.com/un1t/django-cleanup) - Zero configuration file/image removal for local and remote files.
+- [django-image-annotation](https://github.com/founden-bot/django-image-annotation) - Drop-in Django form widget for client-side image annotation, cropping, numbered steps, and pixel-destroying redaction before upload.
 - [django-imagekit](https://github.com/matthewwithanm/django-imagekit) - Django app for processing images for thumbnail, black-and-white and sizes.
 - [django-pictures](https://github.com/codingjoe/django-pictures) - Responsive cross-browser image library using modern codes like AVIF & WebP.
 - [sorl-thumbnail](https://github.com/mariocesar/sorl-thumbnail) - Thumbnails for Django.
